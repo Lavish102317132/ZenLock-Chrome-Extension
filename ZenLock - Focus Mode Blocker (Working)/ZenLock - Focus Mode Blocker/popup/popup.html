@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>ZenLock</title><link rel="stylesheet" href="popup.css"/></head><body>
+<header class="top"><div class="brand"><div class="logo">Z</div><div><div class="name">ZenLock</div><div class="tag">Focus Mode Blocker</div></div></div>
+<button id="toggle" class="toggle"><span class="dot"></span><span class="label">OFF</span></button></header>
+<section class="card hero">
+<div class="timerWrap">
+<svg class="ring" width="96" height="96" viewBox="0 0 120 120" aria-hidden="true">
+<circle class="ringBg" cx="60" cy="60" r="46"></circle>
+<circle class="ringFg" cx="60" cy="60" r="46"></circle>
+</svg>
+<div class="timer"><div id="time" class="time">25:00</div><div id="state" class="state">Ready</div></div>
+</div>
+<div class="actions"><button id="start" class="btn primary">Start Focus</button><button id="stop" class="btn ghost">Stop</button></div>
+<div class="row"><label class="switch"><input type="checkbox" id="strict"/><span class="slider"></span></label>
+<div class="rowText"><div class="rowTitle">Strict Mode</div><div class="rowSub">Prevent disabling while timer runs</div></div></div>
+<div class="row"><label class="switch"><input type="checkbox" id="autoStart" checked/><span class="slider"></span></label>
+<div class="rowText"><div class="rowTitle">Auto-start blocking</div><div class="rowSub">Enable blocking when focus starts</div></div></div>
+</section>
+<section class="card">
+<div class="sectionHead"><div class="sectionTitle">Blocked Websites</div><div class="sectionSub">Add domains like instagram.com</div></div>
+<div class="addRow"><input id="domain" class="input" placeholder="e.g. instagram.com"/><button id="addDomain" class="btn small">Add</button></div>
+<ul id="domains" class="domains"></ul>
+</section>
+<footer class="foot"><div class="muted">Tip: Use Strict Mode for deep work.</div></footer>
+<script src="popup.js"></script></body></html>
